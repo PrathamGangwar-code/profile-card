@@ -5,7 +5,7 @@ import { FaTelegramPlane } from "react-icons/fa";
 import { FaYoutube } from "react-icons/fa6";
 import { BsFillThreadsFill } from "react-icons/bs";
 import { IoIosMail } from "react-icons/io";
-import photo from '../Assets/photo.jpg'
+import photo from '../assets/photo.jpg'
 
 export default function Test() {
   return (  
