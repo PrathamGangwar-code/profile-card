@@ -10,7 +10,7 @@ import photo from '../assets/photo.jpg'
 export default function Test() {
   return (  
     <div className='  justify-center flex items-center flex-col over py-35 '>
-       <div className=' hover:bg-linear-to-r from-red-500 to-orange-500 rounded-4xl flex flex-col items-center p-4'> 
+       <div className=' bg-linear-to-r from-red-500 to-orange-500 rounded-4xl flex flex-col items-center p-4'> 
         <div className='h-40 w-40 rounded-full overflow-hidden justify-center items-center  '>
             <img className='h-full w-full object-cover' src={photo} alt="" />
         </div>
